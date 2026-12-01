@@ -313,3 +313,5 @@ It is a converter that transforms Chinese characters into pinyin. Such can be ve
 * [/r/ChineseLanguage](https://discord.gg/Hnd9Msy)
 * [chinese-guide](https://gitlab.com/tengutengu/chinese-guide)
 * [resource-guide](https://espaspw.github.io/Resource-Guide/#Mandarin)
+* [汉语慢慢学 · Hanyu Manman Xue](https://mandarinhappylearning.top): Free, ad-free HSK-ordered vocabulary and grammar lessons (212 lessons, 660+ words) with example sentences, spoken audio for every example, and a tone-pair trainer. No signup required.
+
