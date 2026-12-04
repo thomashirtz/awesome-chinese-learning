@@ -44,6 +44,7 @@ If you have suggestions please feel free to submit an issue or a pull request :)
 * [Dictionaries](#dictionaries)
   * [Pleco](#pleco)
   * [Hanping](#hanping)
+  * [ChineseKit](#chinesekit)
 * [Translators](#translators)
   * [DeepL Translate](#deepl-translate)
   * [Google translate](#google-translate)
@@ -233,6 +234,9 @@ Two primary chinese-english dictionaries are popular. Both have a free version, 
 ###  [Pleco](https://www.pleco.com/)
 
 ###  [Hanping](https://hanpingchinese.com/)
+
+### [ChineseKit](https://chinesekit.net/)
+Free, ad-free web Chinese-English dictionary with animated stroke order, character decomposition, radical families, and HSK 1–9 vocabulary lists.
 
 ## Translators
 
