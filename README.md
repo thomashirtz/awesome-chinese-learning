@@ -307,6 +307,8 @@ It is a converter that transforms Chinese characters into pinyin. Such can be ve
 1. [Lexilogos](https://www.lexilogos.com/keyboard/pinyin_conversion.htm)
 2. [ChineseConverter](https://www.chineseconverter.com/en/convert/chinese-to-pinyin) (Seems to have many different nice tools, including conversion traditional<=>chinese)
 
+### Chinese Name Generator
+[Chinese Name Lab](https://chinesenamelab.com) generates Chinese names with hanzi, pinyin, English meanings, gender style, and a rule-based naturalness check.
 
 ## Resource guides
 
