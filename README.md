@@ -64,6 +64,7 @@ If you have suggestions please feel free to submit an issue or a pull request :)
   * [Gboard (Android)](#gboard-android)
 * [Miscellaneous](#miscellaneous)
   * [chinese-shadowing](#chinese-shadowing)
+  * [ShadowSub](#shadowsub)
   * [Chinese OCR](#chinese-ocr)
   * [Pinyin Converter](#pinyin-converter)
 * [Resource guides](#resource-guides)
@@ -296,6 +297,9 @@ Online language platform to find teachers for 1-on-1 tutoring. I did not personn
 
 ### [chinese-shadowing](https://github.com/thomashirtz/chinese-shadowing)
 It is a small tool I wrote in order to do some shadowing using the deck mentioned in the Flashcards section. 
+
+### [ShadowSub](https://shadowsub.com/shadowing/chinese)
+A browser tool for shadowing and dictation on Chinese YouTube videos, podcasts or your own files, one line at a time, with pinyin over each line, a slower replay and Anki export. Free in the browser, with paid extras.
 
 ### Chinese OCR
 Here are some Chinese OCRs for converting an image to text using the computer (It can be pretty helpful if you want, for example, put the Chinese textbook's vocabulary list into your Anki deck).
