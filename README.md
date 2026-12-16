@@ -307,6 +307,11 @@ It is a converter that transforms Chinese characters into pinyin. Such can be ve
 1. [Lexilogos](https://www.lexilogos.com/keyboard/pinyin_conversion.htm)
 2. [ChineseConverter](https://www.chineseconverter.com/en/convert/chinese-to-pinyin) (Seems to have many different nice tools, including conversion traditional<=>chinese)
 
+### Chinese Names
+
+A free tool for choosing a Chinese given name. It suggests three two-character names with pinyin, an English meaning and the classical line behind each one, for learners who are asked to pick a name at the start of a course.
+
+1. [Chinese Names](https://chinesenames.io)
 
 ## Resource guides
 
