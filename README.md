@@ -186,6 +186,8 @@ The platform contains many Chinese courses. It is not free; however, it works as
 Shows and movies with a built-in lookup of the Chinese subtitles are available. It is extremely well made; however, the selection of shows having the feature was quite poor several years ago.
 
 ## Text Resources
+### [Pokelingo](https://pokelingo.com/zh-hans/riddle/)
+Free daily Chinese Pokedex guessing game with pinyin and multilingual Pokemon name lookup for short daily reading practice.
 
 ### [Zhihu](https://www.zhihu.com/hot)
 Website similar to Quora, where all the new trends are discussed, questions are asked, ... It seems a great way to know the latest trends.
