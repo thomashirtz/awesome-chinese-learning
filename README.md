@@ -227,6 +227,9 @@ It is an excellent android application for learning how to write characters as w
 ### [Animated stroke order for Chinese characters](https://www.chineseconverter.com/en/convert/chinese-stroke-order-tool) (In Browser)
 A website that can show the stroke orders of the inputed characters.
 
+### [Ready Chinese — Printable Writing Sheets & Mandarin Tools](https://readychinese.com/chinese-writing-practice-sheets/) (In Browser)
+A free, zero-login web tool for generating watermark-free printable A4/US Letter stroke-order writing practice sheets (Tianzi, Mizi, and Huigong grids), alongside interactive Pinyin audio charts, graded stories, and browser-based Mandarin games on [Ready Chinese](https://readychinese.com/).
+
 ## Dictionaries
 Two primary chinese-english dictionaries are popular. Both have a free version, and a version where you have a one-time purchase to get more vocabulary (definitely worth it). Some comparisons exist on the internet. I am more a hanping user, I prefer the ergonomy of it. However, I do know that in general people prefer Pleco.
 
