@@ -44,6 +44,7 @@ If you have suggestions please feel free to submit an issue or a pull request :)
 * [Dictionaries](#dictionaries)
   * [Pleco](#pleco)
   * [Hanping](#hanping)
+  * [hsklist — HSK 3.0 word lists](#hsklist--hsk-30-word-lists)
 * [Translators](#translators)
   * [DeepL Translate](#deepl-translate)
   * [Google translate](#google-translate)
@@ -233,6 +234,11 @@ Two primary chinese-english dictionaries are popular. Both have a free version, 
 ###  [Pleco](https://www.pleco.com/)
 
 ###  [Hanping](https://hanpingchinese.com/)
+
+
+### [hsklist — HSK 3.0 word lists](https://github.com/humancommons/hsk-wordlists)
+
+Open machine-readable word lists for the November 2025 HSK 3.0 syllabus: all 11,000 words with band, traditional form, pinyin (tone marks + numeric), POS and English gloss, as per-level CSV/JSON under CC BY-SA 4.0 with checksums and a full CC-CEDICT attribution file. The companion site [hsklist.com](https://hsklist.com) also tracks, word by word, which entries moved levels compared to the old 2021 standard.
 
 ## Translators
 
