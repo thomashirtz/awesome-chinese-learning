@@ -66,6 +66,7 @@ If you have suggestions please feel free to submit an issue or a pull request :)
   * [chinese-shadowing](#chinese-shadowing)
   * [Chinese OCR](#chinese-ocr)
   * [Pinyin Converter](#pinyin-converter)
+  * [HSKBase](#hskbase)
 * [Resource guides](#resource-guides)
 <!-- End of the table of content --> 
 
@@ -307,6 +308,8 @@ It is a converter that transforms Chinese characters into pinyin. Such can be ve
 1. [Lexilogos](https://www.lexilogos.com/keyboard/pinyin_conversion.htm)
 2. [ChineseConverter](https://www.chineseconverter.com/en/convert/chinese-to-pinyin) (Seems to have many different nice tools, including conversion traditional<=>chinese)
 
+### [HSKBase](https://hskbase.com/tests/sample-papers/)
+Browser-based HSK 2.0 and HSK 3.0 practice tests (11 free HSK 3.0 written & speaking samples, 6 free HSK 2.0 practice papers with original exam audio) plus 9 free no-login study tools (Chinese text HSK level checker, HSK 2.0 vs 3.0 vocabulary comparator, Anki word extractor, and stroke-order practice for 9,500+ characters). Freemium (optional Pro plans unlock additional mock papers and PDF downloads).
 
 ## Resource guides
 
