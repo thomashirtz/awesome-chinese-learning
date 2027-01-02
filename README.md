@@ -227,6 +227,9 @@ It is an excellent android application for learning how to write characters as w
 ### [Animated stroke order for Chinese characters](https://www.chineseconverter.com/en/convert/chinese-stroke-order-tool) (In Browser)
 A website that can show the stroke orders of the inputed characters.
 
+### [HanziMate](https://hanzimate.com) (In Browser)
+Visual Chinese character studio highlighting the exact differing strokes across 216 look-alike character groups (such as 未/末, 土/士, 己/已/巳), with stroke-order animation, phonetic family trees, HSK 3.0 lists, and a free printable confusing-characters PDF.
+
 ## Dictionaries
 Two primary chinese-english dictionaries are popular. Both have a free version, and a version where you have a one-time purchase to get more vocabulary (definitely worth it). Some comparisons exist on the internet. I am more a hanping user, I prefer the ergonomy of it. However, I do know that in general people prefer Pleco.
 
